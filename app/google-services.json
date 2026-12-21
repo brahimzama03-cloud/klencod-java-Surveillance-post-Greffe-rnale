@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "681638834624",
+    "project_id": "renal-care-48h",
+    "storage_bucket": "renal-care-48h.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:681638834624:android:65f80ebd48fc410f49d825",
+        "android_client_info": {
+          "package_name": "com.renalcare.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCR-OvWB4UkgpTitbUBenPwr_1hTVDv9t4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
