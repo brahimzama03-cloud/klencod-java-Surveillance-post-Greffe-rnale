@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>Surveillance greffe rénale – 48 premières heures</title>
+<meta name="claude:search" content="Outil infirmier en français pour surveiller un patient greffé du rein pendant les 48 premières heures. Il enregistre les constantes, la diurèse, les entrées et sorties, le drain, les analyses et les immunosuppresseurs, alerte en cas de valeur dangereuse et prépare les transmissions. Fond illustré d’un rein en forme de branches.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f6f7;--sf:#fff;--ink:#12262b;--mut:#5b7177;--ln:#d5e0e3;--br:#0f5c6e;--brt:#fff;--wn:#8a5200;--wnb:#fff1d6;--cr:#b3261e;--crb:#fde4e1;--ok:#1b7f55;--art:#c2413b;--lf:#2e9e6b;--k1:#f6c9c4;--k2:#e89a94;--g1:#cfeaee;--b2:#2a7fb8;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1a1d;--sf:#15262a;--ink:#e6f0f2;--mut:#93acb2;--ln:#27393e;--br:#5cc4d9;--brt:#06242b;--wn:#f0b24a;--wnb:#3a2c10;--cr:#ff8a80;--crb:#3d1816;--ok:#5fd3a0;--art:#ff8a80;--lf:#5fd3a0;--k1:#5a2a2a;--k2:#3b1a1c;--g1:#123238;--b2:#7fb4f5;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1a1d;--sf:#15262a;--ink:#e6f0f2;--mut:#93acb2;--ln:#27393e;--br:#5cc4d9;--brt:#06242b;--wn:#f0b24a;--wnb:#3a2c10;--cr:#ff8a80;--crb:#3d1816;--ok:#5fd3a0;--art:#ff8a80;--lf:#5fd3a0;--k1:#5a2a2a;--k2:#3b1a1c;--g1:#123238;--b2:#7fb4f5;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(180deg,var(--g1),var(--bg) 420px) var(--bg);color:var(--ink);font:400 16px/1.55 "IBM Plex Sans",system-ui,"Segoe UI",sans-serif}
+.bg{position:fixed;top:0;left:0;width:100%;height:100%;z-index:-1;opacity:.65;pointer-events:none}
+main{max-width:720px;margin:0 auto;padding:16px 14px 40px}
+h1{font-size:1.5rem;font-weight:700;color:var(--br);margin:4px 0 2px}h2{font-size:1.05rem;margin:0 0 10px}
+.sub{color:var(--mut);font-size:.9rem;margin:0 0 14px}
+section{background:color-mix(in srgb,var(--sf) 86%,transparent);backdrop-filter:blur(2px);border:1px solid var(--ln);border-top:4px solid var(--br);border-radius:10px;padding:14px;margin-bottom:12px}
+section:nth-of-type(4n+2){border-top-color:var(--art)}section:nth-of-type(4n+3){border-top-color:var(--lf)}section:nth-of-type(4n+4){border-top-color:var(--wn)}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+label{display:block;font-size:.85rem;color:var(--mut);margin-bottom:2px}
+input,textarea{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--ln);border-radius:6px;padding:8px 10px;min-height:42px}
+input:focus-visible,button:focus-visible{outline:3px solid var(--br);outline-offset:1px}
+button{font:inherit;font-weight:500;border:1px solid transparent;background:linear-gradient(135deg,var(--br),var(--b2));color:var(--brt);border-radius:6px;padding:10px 16px;min-height:44px;cursor:pointer}
+button.s{background:transparent;color:var(--br);border-color:var(--br)}
+button.x{background:none;border:0;color:var(--mut);padding:4px 8px;min-height:32px;font-size:.82rem}
+.full{grid-column:1/-1}
+.bar{height:10px;background:var(--ln);border-radius:5px;overflow:hidden;margin:6px 0}
+.bar i{display:block;height:100%;background:var(--br)}
+.st{display:flex;gap:8px;flex-wrap:wrap}
+.st div{flex:1 1 90px;border:1px solid var(--ln);border-radius:8px;padding:8px 10px}
+.st div:nth-child(1){background:color-mix(in srgb,var(--br) 14%,transparent)}.st div:nth-child(2){background:color-mix(in srgb,var(--b2) 14%,transparent)}.st div:nth-child(3){background:color-mix(in srgb,var(--wn) 14%,transparent)}.st div:nth-child(4){background:color-mix(in srgb,var(--lf) 16%,transparent)}
+.st b{display:block;font-size:1.25rem}.st span{font-size:.8rem;color:var(--mut)}
+.al{border-radius:8px;padding:9px 12px;margin:6px 0;border-inline-start:5px solid}
+.al.c{background:var(--crb);border-color:var(--cr);color:var(--cr);font-weight:500}
+.al.w{background:var(--wnb);border-color:var(--wn);color:var(--wn)}
+.ok{color:var(--ok);font-weight:500}
+.row{border-top:1px solid var(--ln);padding:10px 0;font-size:.92rem}.row:first-child{border-top:0}.row .t{font-weight:700}
+.tag{font-size:.78rem;padding:1px 8px;border-radius:10px;margin-inline-start:6px}
+.tag.c{background:var(--crb);color:var(--cr)}.tag.w{background:var(--wnb);color:var(--wn)}
+.chk{display:flex;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--ln);color:var(--ink);font-size:1rem;margin:0}
+.chk input{width:22px;height:22px;min-height:0;flex:none}
+svg.ch{width:100%;height:auto;display:block}.b1{fill:var(--br)}.b2{fill:var(--cr)}.th{stroke:var(--wn);stroke-dasharray:4 3}
+.note{font-size:.82rem;color:var(--mut)}
+</style>
+</head>
+<body>
+<svg class="bg" aria-hidden="true" viewBox="0 0 400 800" preserveAspectRatio="xMidYMid meet"><defs><linearGradient id="kg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--k1)"/><stop offset="1" style="stop-color:var(--k2)"/></linearGradient></defs><path d="M250 110C345 120 380 235 345 335C320 415 268 475 208 475C148 475 128 425 168 385C198 355 198 300 168 268C128 226 148 100 250 110Z" fill="url(#kg)" stroke="var(--art)" stroke-width="3"/><g fill="none" stroke="var(--art)" stroke-width="3" stroke-linecap="round"><path d="M186 326C215 318 240 300 262 270"/><path d="M262 270C275 250 290 235 305 205"/><path d="M262 270C285 270 310 262 330 250"/><path d="M186 326C225 332 262 340 300 345"/><path d="M300 345C315 335 322 328 328 322"/><path d="M300 345C305 370 300 395 288 420"/><path d="M186 326C215 350 235 385 245 425"/><path d="M245 425C250 438 254 446 258 452"/></g><g fill="none" stroke="var(--br)" stroke-linecap="round"><path stroke-width="7" d="M186 326C150 345 120 380 112 430C104 480 120 540 108 600C100 650 110 720 104 790"/><g stroke-width="4"><path d="M112 430C80 420 55 400 40 370"/><path d="M112 430C140 440 170 450 190 485"/><path d="M113 520C85 510 60 490 45 460"/><path d="M114 540C150 535 180 545 205 570"/><path d="M108 610C75 600 50 580 35 555"/><path d="M108 620C140 625 170 640 195 665"/><path d="M105 700C80 695 62 680 50 660"/><path d="M105 710C130 710 150 722 170 742"/></g></g><g fill="var(--lf)"><circle cx="40" cy="370" r="8"/><circle cx="190" cy="485" r="8"/><circle cx="45" cy="460" r="8"/><circle cx="205" cy="570" r="8"/><circle cx="35" cy="555" r="8"/><circle cx="195" cy="665" r="8"/><circle cx="50" cy="660" r="8"/><circle cx="170" cy="742" r="8"/></g><g fill="var(--art)"><circle cx="305" cy="205" r="4"/><circle cx="330" cy="250" r="4"/><circle cx="328" cy="322" r="4"/><circle cx="288" cy="420" r="4"/><circle cx="258" cy="452" r="4"/></g></svg>
+<main>
+<h1>Surveillance greffe rénale : 48 premières heures</h1>
+<p class="sub">Suivi horaire infirmier avec alertes immédiates. Les seuils sont des valeurs par défaut à confronter au protocole du service et aux prescriptions médicales.</p>
+
+<section>
+<h2>Patient</h2>
+<div class="g">
+<div><label for="w">Poids (kg)</label><input id="w" type="number" min="20" max="250" step="0.5"></div>
+<div><label for="tx">Fin de l’intervention</label><input id="tx" type="datetime-local"></div>
+</div>
+<div id="prog" style="margin-top:12px"></div>
+</section>
+
+<section id="alerts"></section>
+
+<section>
+<h2>Nouvelle mesure</h2>
+<div class="g">
+<div class="full"><label for="tm">Heure de la mesure</label><input id="tm" type="datetime-local"></div>
+<div><label for="sbp">PA systolique</label><input id="sbp" type="number" inputmode="numeric"></div>
+<div><label for="dbp">PA diastolique</label><input id="dbp" type="number" inputmode="numeric"></div>
+<div><label for="hr">Fréquence cardiaque (/min)</label><input id="hr" type="number" inputmode="numeric"></div>
+<div><label for="tp">Température (°C)</label><input id="tp" type="number" step="0.1" inputmode="decimal"></div>
+<div><label for="sp">SpO₂ (%)</label><input id="sp" type="number" inputmode="numeric"></div>
+<div><label for="rr">Fréquence respiratoire (/min)</label><input id="rr" type="number" inputmode="numeric"></div>
+<div><label for="pn">Douleur (0–10)</label><input id="pn" type="number" min="0" max="10" inputmode="numeric"></div>
+<div><label for="ur">Diurèse de la dernière heure (mL)</label><input id="ur" type="number" min="0" inputmode="numeric"></div>
+<div><label for="iv">Apports (mL)</label><input id="iv" type="number" min="0" inputmode="numeric"></div>
+<div><label for="dr">Drain, dernière heure (mL)</label><input id="dr" type="number" min="0" inputmode="numeric"></div>
+<div class="full"><label for="nt">Remarque (site opératoire, aspect des urines…)</label><input id="nt" type="text"></div>
+<div class="full"><button id="add" type="button">Enregistrer la mesure</button></div>
+</div>
+<p id="msg" class="note" role="status"></p>
+</section>
+
+<section><h2>Diurèse par kg et par heure</h2><div id="chart"></div><p class="note">Ligne pointillée = 0,5 mL/kg/h</p></section>
+
+<section><h2>Bilan cumulé</h2><div class="st" id="bal"></div></section>
+
+<section><h2>Soins à faire</h2><div id="tasks"></div></section>
+
+<section>
+<h2>Analyses biologiques</h2>
+<div class="g">
+<div class="full"><label for="lbt">Heure du prélèvement</label><input id="lbt" type="datetime-local"></div>
+<div><label for="lcr">Créatinine (mg/dL)</label><input id="lcr" type="number" step="0.01" inputmode="decimal"></div>
+<div><label for="lk">Potassium (mmol/L)</label><input id="lk" type="number" step="0.1" inputmode="decimal"></div>
+<div><label for="lhb">Hémoglobine (g/dL)</label><input id="lhb" type="number" step="0.1" inputmode="decimal"></div>
+<div style="align-self:end"><button id="ladd" type="button" style="width:100%">Enregistrer</button></div>
+</div>
+<div id="labs" style="margin-top:10px"></div>
+</section>
+
+<section>
+<h2>Immunosuppresseurs et traitements</h2>
+<div class="g">
+<div><label for="mnm">Médicament</label><input id="mnm" type="text"></div>
+<div><label for="mds">Dose</label><input id="mds" type="text"></div>
+<div class="full"><label for="mdt">Heure d’administration prévue</label><input id="mdt" type="datetime-local"></div>
+<div class="full"><button id="madd" type="button">Ajouter au planning</button></div>
+</div>
+<div id="meds" style="margin-top:10px"></div>
+</section>
+
+<section><h2>Historique</h2><div id="hist"></div></section>
+
+<section>
+<h2>Transmissions</h2>
+<button class="s" id="ho" type="button">Générer et copier le résumé</button>
+<textarea id="hot" rows="9" readonly style="margin-top:10px;display:none"></textarea>
+</section>
+
+<p class="note">Outil d’aide uniquement : il ne remplace ni le jugement clinique ni le protocole du service. Prévenir le médecin devant toute alerte rouge. Les données sont enregistrées sur cet appareil uniquement.</p>
+</main>
+<script>
+const $=s=>document.querySelector(s);
+let S={w:70,tx:"",entries:[],tasks:{},labs:[],meds:[]};
+try{const r=localStorage.getItem("kt48fr");if(r)S=Object.assign(S,JSON.parse(r))}catch(e){}
+const save=()=>{try{localStorage.setItem("kt48fr",JSON.stringify(S))}catch(e){}};
+const p2=n=>String(n).padStart(2,"0");
+const lt=d=>d.getFullYear()+"-"+p2(d.getMonth()+1)+"-"+p2(d.getDate())+"T"+p2(d.getHours())+":"+p2(d.getMinutes());
+const fmt=t=>{const d=new Date(t);return p2(d.getDate())+"/"+p2(d.getMonth()+1)+" "+p2(d.getHours())+":"+p2(d.getMinutes())};
+const num=v=>v===""||v==null?null:+v;
+const fx=(n,k)=>n.toFixed(k).replace(".",",");
+const esc=s=>String(s).replace(/[<>&]/g,c=>({"<":"&lt;",">":"&gt;","&":"&amp;"}[c]));
+const TASKS=["Contrôler le site opératoire et le pansement","Vérifier la perméabilité de la sonde urinaire (caillots, obstruction)","Vider et mesurer le drain","Prélever le bilan (créatinine, potassium, hémoglobine) selon prescription","Administrer les immunosuppresseurs à l’heure prévue","Évaluer la douleur et administrer l’antalgique"];
+const al2=a=>a.map(x=>'<div class="al '+(x.l==2?'c':'w')+'">'+x.m+'</div>').join('');
+function ev(e){
+const a=[],c=m=>a.push({l:2,m}),w=m=>a.push({l:1,m}),k=S.w||70;
+if(e.urine!=null){const u=e.urine/k;
+if(e.urine===0)c("Diurèse à 0 mL : vérifier la sonde et prévenir le médecin immédiatement");
+else if(u<0.5)c("Oligurie ("+fx(u,2)+" mL/kg/h), inférieure à 0,5. Prévenir le médecin");
+else if(e.urine>300)w("Polyurie (>300 mL/h) : risque d’hypovolémie, revoir la compensation des apports avec le médecin")}
+if(e.sbp!=null){if(e.sbp<100)c("Hypotension ("+e.sbp+") : risque pour la perfusion du greffon");else if(e.sbp>=180)c("Hypertension sévère ("+e.sbp+")");else if(e.sbp>160)w("Hypertension ("+e.sbp+")")}
+if(e.hr!=null){if(e.hr>110)w("Tachycardie ("+e.hr+")");else if(e.hr<50)w("Bradycardie ("+e.hr+")")}
+if(e.temp!=null){if(e.temp>=38)w("Fièvre ("+fx(e.temp,1)+" °C)");else if(e.temp<36)w("Hypothermie ("+fx(e.temp,1)+" °C)")}
+if(e.spo2!=null){if(e.spo2<90)c("Désaturation sévère ("+e.spo2+" %)");else if(e.spo2<94)w("SpO₂ basse ("+e.spo2+" %)")}
+if(e.rr!=null&&e.rr>24)w("Polypnée ("+e.rr+"/min)");
+if(e.pain!=null&&e.pain>=7)w("Douleur intense ("+e.pain+"/10)");
+if(e.drain!=null&&e.drain>100)c("Drain >100 mL/h : suspicion d’hémorragie, prévenir le chirurgien");
+return a}
+function labAl(l,pv){const a=[];
+if(l.k!=null){if(l.k>5.5)a.push({l:2,m:"Hyperkaliémie ("+fx(l.k,1)+") : prévenir le médecin immédiatement"});else if(l.k<3.5)a.push({l:1,m:"Hypokaliémie ("+fx(l.k,1)+")"})}
+if(l.hb!=null){if(l.hb<7)a.push({l:2,m:"Hémoglobine basse ("+fx(l.hb,1)+")"});if(pv&&pv.hb!=null&&pv.hb-l.hb>=2)a.push({l:2,m:"Chute de l’hémoglobine de "+fx(pv.hb-l.hb,1)+" g/dL : suspicion d’hémorragie"})}
+if(l.cr!=null&&pv&&pv.cr!=null&&l.cr>pv.cr)a.push({l:1,m:"Créatinine en hausse ("+pv.cr+" → "+l.cr+") : prévenir le médecin"});
+return a}
+const sorted=()=>S.entries.slice().sort((a,b)=>new Date(a.time)-new Date(b.time));
+function render(){
+const es=sorted(),k=S.w||70;
+let h=null;if(S.tx)h=(Date.now()-new Date(S.tx))/36e5;
+$("#prog").innerHTML=h==null?'<span class="note">Saisissez la fin de l’intervention pour calculer le temps écoulé.</span>':
+'<b>'+fx(Math.max(0,h),1)+' h / 48 h</b><div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="48" aria-valuenow="'+Math.min(48,Math.max(0,h)).toFixed(0)+'"><i style="width:'+Math.min(100,Math.max(0,h/48*100))+'%"></i></div>'+(h>=48?'<span class="ok">Les 48 heures sont écoulées</span>':'');
+const last=es[es.length-1];
+let ah='<h2>Alertes en cours</h2>';
+if(!last)ah+='<p class="note">Aucune mesure pour le moment.</p>';
+else{ah+='<p class="note">Dernière mesure : '+fmt(last.time)+'</p>';
+const al=ev(last).sort((x,y)=>y.l-x.l);
+ah+=al.length?al2(al):'<p class="ok">Toutes les valeurs sont dans les seuils par défaut.</p>';
+const mins=(Date.now()-new Date(last.time))/6e4;
+if(mins>75&&(h==null||h<48))ah+='<div class="al w">'+Math.round(mins)+' min depuis la dernière mesure. Surveillance attendue toutes les heures</div>'}
+$("#alerts").innerHTML=ah;
+const ch=es.slice(-24).filter(e=>e.urine!=null);
+if(!ch.length)$("#chart").innerHTML='<p class="note">Enregistrez une diurèse pour afficher le graphique.</p>';
+else{const us=ch.map(e=>e.urine/k),mx=Math.max(1.5,...us),W=300,H=100,bw=W/ch.length;
+let s='<svg class="ch" viewBox="0 0 300 108" role="img" aria-label="Graphique de la diurèse par kg et par heure">';
+us.forEach((u,i)=>{const bh=u/mx*H;s+='<rect class="'+(u<0.5?'b2':'b1')+'" x="'+(i*bw+bw*.15).toFixed(1)+'" y="'+(H-bh).toFixed(1)+'" width="'+(bw*.7).toFixed(1)+'" height="'+bh.toFixed(1)+'" rx="2"/>'});
+const ty=H-0.5/mx*H;s+='<line class="th" x1="0" x2="300" y1="'+ty+'" y2="'+ty+'" stroke-width="1.5"/></svg>';
+$("#chart").innerHTML=s}
+const sum=f=>es.reduce((t,e)=>t+(e[f]||0),0),inn=sum("iv"),out=sum("urine")+sum("drain");
+$("#bal").innerHTML=[["Entrées",inn],["Diurèse",sum("urine")],["Drain",sum("drain")],["Bilan",inn-out]].map(x=>'<div><b>'+x[1]+'</b><span>'+x[0]+' (mL)</span></div>').join('');
+$("#tasks").innerHTML=TASKS.map((t,i)=>'<label class="chk"><input type="checkbox" data-t="'+i+'"'+(S.tasks[i]?' checked':'')+'>'+t+'</label>').join('');
+$("#hist").innerHTML=es.length?es.slice().reverse().map(e=>{const al=ev(e),mx=Math.max(0,...al.map(x=>x.l));
+return '<div class="row"><span class="t">'+fmt(e.time)+'</span>'+(mx?'<span class="tag '+(mx==2?'c':'w')+'">'+(mx==2?'Danger':'Alerte')+'</span>':'')+
+'<button class="x" data-d="'+e.id+'" type="button">Supprimer</button><br>'+
+['PA '+(e.sbp!=null&&e.dbp!=null?e.sbp+'/'+e.dbp:'–'),'FC '+(e.hr??'–'),'T° '+(e.temp??'–'),'SpO₂ '+(e.spo2??'–'),'Diurèse '+(e.urine??'–'),'Apports '+(e.iv??'–'),'Drain '+(e.drain??'–')].join(' | ')+
+(e.note?'<br><span class="note">'+esc(e.note)+'</span>':'')+'</div>'}).join(''):'<p class="note">Aucune mesure enregistrée.</p>';
+renderLM()}
+function renderLM(){
+const ls=S.labs.slice().sort((a,b)=>new Date(a.time)-new Date(b.time));
+$("#labs").innerHTML=ls.length?ls.slice().reverse().map(l=>{const i=ls.indexOf(l);return '<div class="row"><span class="t">'+fmt(l.time)+'</span><button class="x" data-ld="'+l.id+'" type="button">Supprimer</button><br>Créatinine '+(l.cr??'–')+' | K⁺ '+(l.k??'–')+' | Hb '+(l.hb??'–')+al2(labAl(l,ls[i-1]))+'</div>'}).join(''):'<p class="note">Aucune analyse enregistrée.</p>';
+const ms=S.meds.slice().sort((a,b)=>new Date(a.due)-new Date(b.due)),now=Date.now();let od=[];
+$("#meds").innerHTML=ms.length?ms.map(m=>{const late=!m.given&&now-new Date(m.due)>18e5;if(late)od.push(m);
+return '<div class="row"><b>'+esc(m.name)+'</b> '+esc(m.dose)+' <span class="t">'+fmt(m.due)+'</span>'+(m.given?'<span class="ok"> Donné à '+fmt(m.given)+'</span>':late?'<span class="tag c">En retard</span>':'')+'<br>'+(m.given?'':'<button class="s" data-mg="'+m.id+'" type="button">Marquer comme donné</button> ')+'<button class="x" data-mdel="'+m.id+'" type="button">Supprimer</button></div>'}).join(''):'<p class="note">Aucun traitement planifié.</p>';
+let ex=[];const ll=ls[ls.length-1];if(ll)ex=ex.concat(labAl(ll,ls[ls.length-2]));
+od.forEach(m=>ex.push({l:2,m:"Traitement en retard : "+esc(m.name)+" (prévu à "+fmt(m.due)+")"}));
+if(ex.length)$("#alerts").innerHTML+=al2(ex)}
+$("#w").value=S.w;$("#tx").value=S.tx;$("#tm").value=lt(new Date());$("#lbt").value=lt(new Date());$("#mdt").value=lt(new Date());
+$("#w").onchange=e=>{S.w=+e.target.value||70;save();render()};
+$("#tx").onchange=e=>{S.tx=e.target.value;save();render()};
+$("#add").onclick=()=>{
+const g=i=>num($(i).value);
+const e={id:Date.now(),time:$("#tm").value||lt(new Date()),sbp:g("#sbp"),dbp:g("#dbp"),hr:g("#hr"),temp:g("#tp"),spo2:g("#sp"),rr:g("#rr"),pain:g("#pn"),urine:g("#ur"),iv:g("#iv"),drain:g("#dr"),note:$("#nt").value.trim()};
+if(Object.values(e).every((v,i)=>i<2||v===null||v==="")){$("#msg").textContent="Saisissez au moins une valeur.";return}
+S.entries.push(e);save();
+["sbp","dbp","hr","tp","sp","rr","pn","ur","iv","dr","nt"].forEach(i=>$("#"+i).value="");
+$("#tm").value=lt(new Date());$("#msg").textContent="Mesure enregistrée.";render()};
+$("#ladd").onclick=()=>{const l={id:Date.now(),time:$("#lbt").value||lt(new Date()),cr:num($("#lcr").value),k:num($("#lk").value),hb:num($("#lhb").value)};if(l.cr==null&&l.k==null&&l.hb==null)return;S.labs.push(l);save();["lcr","lk","lhb"].forEach(i=>$("#"+i).value="");$("#lbt").value=lt(new Date());render()};
+$("#madd").onclick=()=>{const n=$("#mnm").value.trim();if(!n||!$("#mdt").value)return;S.meds.push({id:Date.now(),name:n,dose:$("#mds").value.trim(),due:$("#mdt").value,given:null});save();$("#mnm").value="";$("#mds").value="";render()};
+document.addEventListener("change",e=>{const t=e.target.dataset&&e.target.dataset.t;if(t!=null){S.tasks[t]=e.target.checked;save()}});
+document.addEventListener("click",e=>{const d=e.target.dataset;if(!d)return;
+if(d.mg){const m=S.meds.find(x=>x.id==d.mg);if(m){m.given=lt(new Date());save();render()}return}
+const id=d.d||d.ld||d.mdel;if(!id)return;
+if(d.c){if(d.ld)S.labs=S.labs.filter(x=>x.id!=id);else if(d.mdel)S.meds=S.meds.filter(x=>x.id!=id);else S.entries=S.entries.filter(x=>x.id!=id);save();render()}
+else{e.target.dataset.c=1;e.target.textContent="Confirmer";e.target.style.color="var(--cr)"}});
+$("#ho").onclick=()=>{const es=sorted(),l=es[es.length-1],k=S.w||70;
+const h=S.tx?fx((Date.now()-new Date(S.tx))/36e5,1):"?";
+const sum=f=>es.reduce((t,e)=>t+(e[f]||0),0);
+let t="Transmissions greffe rénale | Poids "+k+" kg | Post-op : "+h+" h\n";
+if(l){t+="Dernière mesure "+fmt(l.time)+" : PA "+(l.sbp??"–")+"/"+(l.dbp??"–")+", FC "+(l.hr??"–")+", T° "+(l.temp??"–")+", SpO₂ "+(l.spo2??"–")+", douleur "+(l.pain??"–")+"\n";
+const al=ev(l);t+="Alertes : "+(al.length?al.map(x=>x.m).join(" ; "):"aucune")+"\n"}
+t+="Bilan : entrées "+sum("iv")+" mL, diurèse "+sum("urine")+" mL, drain "+sum("drain")+" mL, bilan "+(sum("iv")-sum("urine")-sum("drain"))+" mL\n";
+const ll=S.labs.slice().sort((a,b)=>new Date(a.time)-new Date(b.time)).pop();if(ll)t+="Dernière analyse "+fmt(ll.time)+" : créatinine "+(ll.cr??"–")+", K⁺ "+(ll.k??"–")+", Hb "+(ll.hb??"–")+"\n";
+const pm=S.meds.filter(m=>!m.given);if(pm.length)t+="Traitements à venir : "+pm.map(m=>m.name+" "+fmt(m.due)).join(" ; ")+"\n";
+const nd=TASKS.filter((_,i)=>!S.tasks[i]);t+="Soins non faits : "+(nd.length?nd.join(" ; "):"aucun");
+const ta=$("#hot");ta.style.display="block";ta.value=t;ta.select();
+try{navigator.clipboard.writeText(t)}catch(e){}};
+render();setInterval(render,6e4);
+</script>
+</body>
+</html>
